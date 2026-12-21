@@ -1,0 +1,13 @@
+{
+  "n_causal_bags_ge3peaks": 11154,
+  "mean_abs_delta_atac_top_attn": 0.25218234198448664,
+  "mean_abs_delta_atac_bag_mean": 0.20638453753680788,
+  "mean_abs_delta_atac_lowest_attn": 0.17471955001167389,
+  "mean_abs_delta_atac_closest_peak": 0.19371139657458172,
+  "mean_signed_delta_atac_top_attn": -0.12054482809641377,
+  "mean_signed_delta_atac_lowest_attn": -0.03696308195688708,
+  "enrichment_top_vs_lowest": 1.4433550336389778,
+  "wilcoxon_p_top_gt_mean": 1.4018227580384968e-13,
+  "wilcoxon_p_top_gt_lowest": 1.6290453895331784e-130,
+  "wilcoxon_p_top_vs_closest": 1.040845230240314e-95
+}

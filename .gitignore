@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+outputs/oof_predictions.tsv.gz
+outputs/oof_attention_weights.npz
+.ipynb_checkpoints/

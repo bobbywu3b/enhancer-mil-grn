@@ -1,0 +1,5 @@
+JASPAR Database License Notice
+Date: 2026-12-21
+Please review the JASPAR terms of use at:
+- https://jaspar.elixir.no/
+- https://jaspar.elixir.no/api/
